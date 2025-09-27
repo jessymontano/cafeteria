@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Café Canela</title>
+  </head>
+  <body class="bg-tertiary">
+    <!-- HEADER: encabezado principal del sitio -->
+    <header>
+      <!-- NAV: barra de navegación con enlaces internos a secciones -->
+      <nav
+        aria-label="Navegación principal"
+        class="navbar navbar-expand-lg bg-primary text-light fixed-top shadow"
+      >
+        <div class="container-fluid">
+          <a href="#" class="navbar-brand flex-sm-fill mx-lg-0 px-lg-3"
+            ><img
+              src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.pinclipart.com%2Fpicdir%2Fbig%2F340-3403290_coffee-cup-icon-png-clipart.png&f=1&nofb=1&ipt=636f6e45c10cf14486c98ffce0a1f81463aa33d5d8ce1672f674a72be9455a6f"
+              alt="taza de café"
+              width="30"
+              class="d-inline-block align-text-top fw-bold"
+            />
+            Cafetería Canela</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul
+              class="navbar-nav nav-fill justify-content-center flex-column flex-sm-row text-center mx-auto mx-lg-0 ms-lg-auto px-lg-3"
+            >
+              <!-- href="#menu" apunta a id="menu" más abajo-->
+
+              <li class="nav-item">
+                <a
+                  href="./index.html#menu"
+                  class="nav-link flex-sm-fill text-sm-center fw-bold"
+                  >Menú</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="./index.html#articulos"
+                  class="nav-link flex-sm-fill text-sm-center fw-bold"
+                  >Artículos</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="./galeria.html"
+                  class="nav-link flex-sm-fill text-sm-center fw-bold"
+                  >Galería</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="./contacto.html"
+                  class="nav-link flex-sm-fill text-sm-center fw-bold"
+                  >Contacto</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- MAIN: contenido principal (solo un <main> por documento) -->
+    <main class="container pt-5">
+      <!--SECTION: Galería con figure/figcaption -->
+      <section id="galeria" aria-labelledby="titulo-galeria">
+        <h2 id="titulo-galeria" class="text-center my-5">Galería</h2>
+        <div
+          id="carouselExampleIndicators"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fd.newsweek.com%2Fen%2Ffull%2F2032332%2Fbarista-making-coffee.jpg&f=1&nofb=1&ipt=9e0a8164667a1a4b37a4bef717d41c1889a63bf9777a4b9ec7d66a0bb8045b8a"
+                alt="Barista preparando café con máquina"
+                class="d-block w-100"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia.timeout.com%2Fimages%2F105610702%2Fimage.jpg&f=1&nofb=1&ipt=c97de197e72b8aa2f70f34b268011ebef8dfca1996d0da0ed8f490bb17ff1367"
+                alt="Terraza del café"
+                class="d-block w-100"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fes.best-wallpaper.net%2Fwallpaper%2F3840x2160%2F1706%2FMany-coffee-beans-grain_3840x2160.jpg&f=1&nofb=1&ipt=44fd78845e0ab9d4fc5d66cdfceeb1edde89a422b06c7b8de73abe0be5304d82"
+                alt="Granos de café tostados"
+                class="d-block w-100"
+              />
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+    </main>
+    <!-- FOOTER: información de cierre -->
+    <div class="w-100 bg-primary">
+      <footer class="py-3 mt-4">
+        <!--Enlaces secundarios (políticas/aviso) podrían ir aquí -->
+        <nav aria-label="Navegación secundaria">
+          <ul
+            class="nav justify-content-center border-bottom border-secondary pb-3 mb-3"
+          >
+            <li class="nav-item">
+              <a href="#aviso" class="nav-link px-2 text-body-secondary"
+                >Aviso de privacidad</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="#terminos" class="nav-link px-2 text-body-secondary"
+                >Términos de uso</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <p class="text-center text-body-secondary">
+          &copy; 2025 Cafetería Canela • Todos los derechos reservados
+        </p>
+        <p class="text-center text-body-secondary">
+          Página hecha por Jessica Montaño Lares para la materia de Diseño de
+          FrontEnd
+        </p>
+      </footer>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

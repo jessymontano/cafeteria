@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Café Canela</title>
+  </head>
+  <body class="bg-tertiary">
+    <!-- HEADER: encabezado principal del sitio -->
+    <header>
+      <!-- NAV: barra de navegación con enlaces internos a secciones -->
+      <nav
+        aria-label="Navegación principal"
+        class="navbar navbar-expand-lg bg-primary text-light fixed-top shadow"
+      >
+        <div class="container-fluid">
+          <a href="#" class="navbar-brand flex-sm-fill mx-lg-0 px-lg-3"
+            ><img
+              src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.pinclipart.com%2Fpicdir%2Fbig%2F340-3403290_coffee-cup-icon-png-clipart.png&f=1&nofb=1&ipt=636f6e45c10cf14486c98ffce0a1f81463aa33d5d8ce1672f674a72be9455a6f"
+              alt="taza de café"
+              width="30"
+              class="d-inline-block align-text-top fw-bold"
+            />
+            Cafetería Canela</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul
+              class="navbar-nav nav-fill justify-content-center flex-column flex-sm-row text-center mx-auto mx-lg-0 ms-lg-auto px-lg-3"
+            >
+              <!-- href="#menu" apunta a id="menu" más abajo-->
+
+              <li class="nav-item">
+                <a
+                  href="./index.html#menu"
+                  class="nav-link flex-sm-fill text-sm-center fw-bold"
+                  >Menú</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="./index.html#articulos"
+                  class="nav-link flex-sm-fill text-sm-center fw-bold"
+                  >Artículos</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="./galeria.html"
+                  class="nav-link flex-sm-fill text-sm-center fw-bold"
+                  >Galería</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="./contacto.html"
+                  class="nav-link flex-sm-fill text-sm-center fw-bold"
+                  >Contacto</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- MAIN: contenido principal (solo un <main> por documento) -->
+    <main class="pt-5">
+      <!-- SECTION: Contacto con FORM accesible -->
+      <section
+        id="contacto"
+        aria-labelledby="titulo-contacto"
+        class="container py-5"
+      >
+        <h2 id="titulo-contacto" class="text-center mb-5 fw-bold">Contacto</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-6">
+            <!--form: usar label + for para accesibilidad; name en inputs facilita envío -->
+            <div class="card shadow rounded-4">
+              <div class="card-body p-4">
+                <h3 class="card-title mb-4 text-center">Envíanos un mensaje</h3>
+                <form action="#" method="post">
+                  <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="nombre"
+                      name="nombre"
+                      placeholder="Tu nombre"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label for="correo" class="form-label">Correo</label>
+                    <!-- type="email" activa validación básica del navegador -->
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="correo"
+                      name="correo"
+                      placeholder="tucorreo@ejemplo.com"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label for="mensaje" class="form-label">Mensaje</label>
+                    <textarea
+                      class="form-control"
+                      id="mensaje"
+                      name="mensaje"
+                      rows="4"
+                      placeholder="¿En qué podemos ayudarte?"
+                      required
+                    ></textarea>
+                  </div>
+                  <!-- button type="submit" envía el formulario -->
+                  <button type="submit" class="btn btn-primary w-100">
+                    Enviar
+                  </button>
+                  <!-- Nota didáctica: action="#" no envía a ningún servidor; es un demo local -->
+
+                  <p class="form-text text-muted mt-2 text-center">
+                    *Ejemplo educativo: este formulario no envía datos reales.
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+          <!-- ASIDE: contenido complementario -->
+          <div class="col-12 col-lg-5">
+            <div class="card shadow rounded-4 h-100">
+              <div class="card-body p-4 text-center">
+                <h3 class="card-title mb-3">Horarios y ubicación</h3>
+                <p class="text-muted mb-1">
+                  Wi-Fi gratis • Pet friendly • Terraza
+                </p>
+                <p class="mb-3">Lun-Sáb: 8:00-20:00 • Dom: 9:00-14:00</p>
+                <!-- address: datos de contacto/ubicación; no es para cualquier dirección postal genérica -->
+
+                <address class="mb-3">
+                  Blvd. Universidad 76, Hermosillo, Sonora
+                </address>
+                <div class="ratio ratio-4x3">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d634.447268806497!2d-110.96347954720537!3d29.081923370704786!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86ce8529beb439ff%3A0x6d1b147663509cfe!2sEDIFICIO%205G%20-%20INGENIER%C3%8DA%20INDUSTRIAL!5e0!3m2!1ses-419!2smx!4v1758945846749!5m2!1ses-419!2smx"
+                    style="border: 0"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- FOOTER: información de cierre -->
+    <div class="w-100 bg-primary">
+      <footer class="py-3 mt-4">
+        <!--Enlaces secundarios (políticas/aviso) podrían ir aquí -->
+        <nav aria-label="Navegación secundaria">
+          <ul
+            class="nav justify-content-center border-bottom border-secondary pb-3 mb-3"
+          >
+            <li class="nav-item">
+              <a href="#aviso" class="nav-link px-2 text-body-secondary"
+                >Aviso de privacidad</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="#terminos" class="nav-link px-2 text-body-secondary"
+                >Términos de uso</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <p class="text-center text-body-secondary">
+          &copy; 2025 Cafetería Canela • Todos los derechos reservados
+        </p>
+        <p class="text-center text-body-secondary">
+          Página hecha por Jessica Montaño Lares para la materia de Diseño de
+          FrontEnd
+        </p>
+      </footer>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
